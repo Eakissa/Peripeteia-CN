@@ -5,6 +5,7 @@ import bz2
 import hashlib
 import json
 import shutil
+import subprocess
 import sys
 import tempfile
 import zipfile
@@ -136,16 +137,25 @@ def install(source, target, verify_only=False):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--switch", choices=("menu", "enable", "disable", "status"),
+                        help="切换当前游戏安装的汉化状态")
     parser.add_argument("game", nargs="?", type=Path, help="Steam 游戏目录")
     parser.add_argument("--output", type=Path, help="汉化副本目录")
     parser.add_argument("--verify", action="store_true", help="只校验原版")
     args = parser.parse_args()
     try:
+        if args.switch:
+            from switch_patch import run_switch
+            run_switch(args.game or Path(__file__).resolve().parent, args.switch)
+            return 0
         source = args.game or Path(input("Steam 游戏目录（含 Peripeteia.exe）：").strip().strip('"'))
         target = args.output or source.resolve().with_name("Peripeteia-CN")
         install(source, target, verify_only=args.verify)
-    except (OSError, ValueError, KeyError, EOFError, zipfile.BadZipFile) as error:
+    except (OSError, ValueError, KeyError, EOFError, zipfile.BadZipFile, subprocess.SubprocessError) as error:
         print(f"安装停止。{error}", file=sys.stderr)
+        return 1
+    except KeyboardInterrupt:
+        print("操作已中断。可重新打开菜单查看状态。", file=sys.stderr)
         return 1
     return 0
 
