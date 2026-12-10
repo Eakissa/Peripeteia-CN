@@ -2,7 +2,7 @@
 
 适用于 **Windows Steam Build 22841583** 的玩家简体中文补丁。启用后，可以直接从 Steam 启动汉化版。
 
-[下载 v0.4.1 补丁 ZIP](https://github.com/Eakissa/Peripeteia-CN/releases/download/v0.4.1/Peripeteia-CN-Patch-v0.4.1.zip) · [版本说明](https://github.com/Eakissa/Peripeteia-CN/releases/tag/v0.4.1)
+[下载 v0.5.0 补丁 ZIP](https://github.com/Eakissa/Peripeteia-CN/releases/download/v0.5.0/Peripeteia-CN-Patch-v0.5.0.zip) · [版本说明](https://github.com/Eakissa/Peripeteia-CN/releases/tag/v0.5.0)
 
 ## 安装
 
@@ -19,6 +19,12 @@
 3. 如果 Steam 已更新且旧补丁提示版本或文件校验不符，在 Steam 的 **属性 → 已安装文件 → 验证游戏文件的完整性** 恢复官方文件，随后使用支持新 Build 的补丁。
 
 启用期间请保留 `.peripeteia-cn`，里面存放原版备份与切换记录。切换中断后，可重新打开 CMD，选择 **2. 取消汉化** 恢复。安装器只处理清单中的游戏资源。
+
+## v0.5.0 更新内容
+
+- 按说话人和分支逐条校订前期 **19 组对话、559 个节点**，覆盖开场公寓的卡霞、巨构城的雅库布和接待员、天文馆的尼采卡与神父，以及车站一带的初遇对白和教学。
+- 补译 **19 条运行时提示片段和 4 类固定界面标签**，包括剩余弹药、口径、射速、按键绑定、删除或覆盖存档的确认、危险状态、人行通道与市场指示。保留游戏实时填入的按键、名称和数值。
+- 图形选项中的 `FXAA`、帧率单位 `FPS` 和装备型号仍按通用写法显示。有些后期短对话仍沿用早期译稿。
 
 ## v0.4.1 更新内容
 
