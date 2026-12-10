@@ -39,6 +39,11 @@
 | **宵禁告示** | **演出海报** |
 | ![宵禁告示](docs/previews/curfew-sign.png) | ![演出海报](docs/previews/concert-poster.png) |
 
+## 贡献者
+
+- **Eakissa** 负责项目维护、版本发布和汉化方向。
+- **[OpenAI Codex](https://github.com/codex)（AI 协助）** 参与翻译初稿、按对话语境校订、贴图文字本地化、安装工具及离线校验。
+
 ## 字体
 
 嵌入的中文字体来自 Noto Sans SC，按随包的 `OFL.txt` 分发。Python 运行时按其目录中的 `LICENSE.txt` 分发。
