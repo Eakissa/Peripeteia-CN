@@ -2,7 +2,7 @@
 
 适用于 **Windows Steam Build 22841583** 的玩家简体中文补丁。启用后，可以直接从 Steam 启动汉化版。
 
-[下载 v0.4.0 补丁 ZIP](https://github.com/Eakissa/Peripeteia-CN/releases/download/v0.4.0/Peripeteia-CN-Patch-v0.4.0.zip) · [版本说明](https://github.com/Eakissa/Peripeteia-CN/releases/tag/v0.4.0)
+[下载 v0.4.1 补丁 ZIP](https://github.com/Eakissa/Peripeteia-CN/releases/download/v0.4.1/Peripeteia-CN-Patch-v0.4.1.zip) · [版本说明](https://github.com/Eakissa/Peripeteia-CN/releases/tag/v0.4.1)
 
 ## 安装
 
@@ -19,6 +19,12 @@
 3. 如果 Steam 已更新且旧补丁提示版本或文件校验不符，在 Steam 的 **属性 → 已安装文件 → 验证游戏文件的完整性** 恢复官方文件，随后使用支持新 Build 的补丁。
 
 启用期间请保留 `.peripeteia-cn`，里面存放原版备份与切换记录。切换中断后，可重新打开 CMD，选择 **2. 取消汉化** 恢复。安装器只处理清单中的游戏资源。
+
+## v0.4.1 更新内容
+
+- 补译运行时生成的义体能耗、金钱、徒手、日志更新和存档提示。按键和能耗数值继续由游戏按实际状态显示。
+- 物品栏和菜单中的中文使用字形更清晰的独立材质，避免粗化和发光盖住笔画。
+- 按上下文校订废品商费莱蒙的开场对白、义体与枪械教学，以及带回放映机旁仿生人的支线。
 
 ## v0.4.0 更新内容
 

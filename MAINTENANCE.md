@@ -8,6 +8,7 @@
 
 - `translation.zh.json` 是既有译文，`refined.zh.json` 是任务、教学等内容的校订，`dialogue-v04-review.zh.json` 是长对话校订，后者优先。回填按完整原文匹配。
 - `dialogue-review/long-dialogue-source.json` 给每段待校原文保留对话资源及节点位置；`long-*.tsv` 保存逐段译文，`branch-options.tsv` 按节点记录相关短分支，`place-names.tsv` 保存相关译名修订。编辑后用 `dialogue-review/build_review.py` 导出，它会验证条目覆盖、控制标记和换行。
+- `dialogue-review/filemon-v041.tsv` 按费莱蒙对话资源的节点记录这条支线的修订。`dialogue-review/build_hotfix.py` 构建 v0.4.1，按原文和索引双重核验动态 HUD 文本片段，并验证中文备用字体使用独立材质。Steam 更新后需重新定位这些运行时文本。
 - `markov.zh.json` 维护三套随机语料。改动后检查分词和行结构，并用新语料重新生成中文字形。
 - `texture-survey/贴图文字清单.csv` 记录纹理位置。布局在 `wave1/layouts.py` 与 `refinement/render_extra.py`。底图从本机原版提取。
 - 当前 Build 上使用 `dialogue-review/build_release.py` 重新编译游戏文本、字体和差分包，并核对保留的贴图资源。需要调整贴图时，先在隔离副本用 `refinement/assemble.py` 更新贴图工作文件，再重新构建。原版提取资料、Unity 类型树和构建依赖保存在本机工作目录。
