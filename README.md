@@ -1,8 +1,10 @@
 # Peripeteia 简体中文补丁
 
-适用于 **Windows Steam Build 22841583** 的玩家简体中文补丁。启用后，可以直接从 Steam 启动汉化版。
+适用于 **Windows Steam Build 27509147** 的玩家简体中文补丁。启用后，可以直接从 Steam 启动汉化版。
 
-[下载 v0.5.0 补丁 ZIP](https://github.com/Eakissa/Peripeteia-CN/releases/download/v0.5.0/Peripeteia-CN-Patch-v0.5.0.zip) · [版本说明](https://github.com/Eakissa/Peripeteia-CN/releases/tag/v0.5.0)
+[下载 v0.6.0 补丁 ZIP](https://github.com/Eakissa/Peripeteia-CN/releases/download/v0.6.0/Peripeteia-CN-Patch-v0.6.0.zip) · [版本说明](https://github.com/Eakissa/Peripeteia-CN/releases/tag/v0.6.0)
+
+**从旧补丁升级**　Steam 已更新到 Build 27509147 时，请先在 Steam 验证游戏文件完整性，再解压新版并选 1。新版能识别旧安装记录，避免用旧备份覆盖新资源。
 
 ## 安装
 
@@ -19,6 +21,12 @@
 3. 如果 Steam 已更新且旧补丁提示版本或文件校验不符，在 Steam 的 **属性 → 已安装文件 → 验证游戏文件的完整性** 恢复官方文件，随后使用支持新 Build 的补丁。
 
 启用期间请保留 `.peripeteia-cn`，里面存放原版备份与切换记录。切换中断后，可重新打开 CMD，选择 **2. 取消汉化** 恢复。安装器只处理清单中的游戏资源。
+
+## v0.6.0 更新内容
+
+- 按新版原始资源重建差分。重新定位 107 条纹理记录，保留 93 组汉化贴图。按英文原文重新定位了 53 条编号变动的运行时文本，另补译 5 条。
+- 补译装填弹药、操作物品时无法存档的提示及格挡能耗说明，更新电梯控制面板、磁带播放器、车站日志和神父新增对白。任务奖励跟随原版改为 150 兹罗提。
+- 复核前期 19 组对话的 560 个节点和场景内 565 个缓存节点，保留中文字体材质与随机语料。
 
 ## v0.5.0 更新内容
 

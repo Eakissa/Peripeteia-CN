@@ -12,7 +12,13 @@
 - `dialogue-review/early-review/` 按对话资源编号存放前期分支译文。`dialogue-review/build_early_release.py` 构建 v0.5.0，按资源、节点、选项及原文核对回填，同步检查已缓存进场景的对白。新 Build 需复核对话名、原文和分支位置。
 - `markov.zh.json` 维护三套随机语料。改动后检查分词和行结构，并用新语料重新生成中文字形。
 - `texture-survey/贴图文字清单.csv` 记录纹理位置。布局在 `wave1/layouts.py` 与 `refinement/render_extra.py`。底图从本机原版提取。
-- 当前 Build 上使用 `dialogue-review/build_release.py` 重新编译游戏文本、字体和差分包，并核对保留的贴图资源。需要调整贴图时，先在隔离副本用 `refinement/assemble.py` 更新贴图工作文件，再重新构建。原版提取资料、Unity 类型树和构建依赖保存在本机工作目录。
+- v0.5.0 使用 `dialogue-review/build_release.py` 重新编译游戏文本、字体和差分包，并核对保留的贴图资源。需要调整贴图时，先在隔离副本用 `refinement/assemble.py` 更新贴图工作文件，再重新构建。原版提取资料、Unity 类型树和构建依赖保存在本机工作目录。
+
+## v0.6.0 基线
+
+Windows Steam Build 27509147。对照 Steam 当前 depot 清单核对全部 66 个游戏文件，再从当前资源生成差分。在本机工作目录 `b27509147` 中运行 `rebase.py`，再用 `check.py` 回读资源，用 `test_release.py pack` 打包并用 `test_release.py test` 在独立副本测试。重新提取 IL2CPP 类型树和场景字段后，按原始字符串唯一匹配运行时条目，按纹理名和实际图像复核贴图。字体回退资产与材质按当前版本重新定位。原有安装器继续读取第 1 版差分格式。
+
+验证时对照 29 个输入文件的 SHA-256，重建 20 个目标文件。安装和还原测试覆盖 66 个游戏文件，包含版本不匹配、文件内容不匹配和旧版安装记录。正式发布前核对包内清单、发布标签及下载文件的哈希。
 
 ## Steam 更新后的处理
 
